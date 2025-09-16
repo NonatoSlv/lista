@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lista de Compras</string>
+    <string name="lista_carros">Lista de Carros</string>
+    <string name="marca">Marca:</string>
+    <string name="modelo">Modelo:</string>
+    <string name="ano">Ano:</string>
+    <string name="preco">Preço:</string>
+</resources>
